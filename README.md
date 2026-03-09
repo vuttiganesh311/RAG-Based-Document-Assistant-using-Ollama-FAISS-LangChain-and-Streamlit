@@ -8,7 +8,6 @@ Structure mirrors the specification:
 GCP_RAG/
   app/            # main python code and Streamlit UI
   data/           # storage for PDFs, cache, vector index, eval data
-  infra/          # deployment helpers (gcp_deploy.md, startup.sh)
   tests/          # sample queries
 ```
 
