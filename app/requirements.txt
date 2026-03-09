@@ -1,0 +1,15 @@
+langchain==0.2.0
+langchain-community==0.2.0
+faiss-cpu>=1.8,<2
+sentence-transformers==2.7.0
+PyMuPDF
+pdfplumber
+pytesseract
+Pillow
+streamlit
+ragas
+pandas
+python-dotenv
+ollama
+fastapi
+langgraph
